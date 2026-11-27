@@ -1,0 +1,6 @@
+{
+  "name": "Mô Phỏng 3D Sự Sinh Sản Của Tế Bào & Hình Thành Khối U",
+  "description": "Ứng dụng mô phỏng Sinh học 3D tương tác minh họa quá trình phân chia tế bào bình thường có kiểm soát, sự tăng sinh mất kiểm soát hình thành khối u và các loại tế bào chuyên hóa theo chương trình SGK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
